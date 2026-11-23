@@ -12,3 +12,10 @@ Okayyyy so update.
 My team got knocked out pretty early, and in the off-season a bunch of roster changes are happening. Still, this is like my first real commitment towards a sports team, so it'll hold a special place in my heart.
 <img width="861" height="589" alt="image" src="https://github.com/user-attachments/assets/f90454dd-5169-45af-81e0-01bb19144633" />
 closer look at the base - the top part is geometric and I have sharper trees near the edges to represent the "woods" in the summoner's rift. There's a nexus base near one of the diagonals as well.
+
+|Item|	Qty	|Supplier|	Cost/item|	Total Cost|	link|
+|---|---|---|---|---|---|
+|HMX Blue Star Silent Tactile Switches (10pc pack)	|2|	LumeKeebs|	$3.80	|$7.60	|https://lumekeebs.com/products/hmx?srsltid=AU7gw4Wv8FFQyIJeBw-oEERtGDlaUTfkPyqn77sgmNaHJJglyFnx1cRb|
+|Custom 3D prints - PLA	|1	|Printing Legion	|$4.80	|$4.80	|https://hackclub.slack.com/archives/C083P4FJM46/p1792352609039849|
+|Custom 3D prints - Resin	|1|	JLC3DP	|$0.01	|$0.01	|https://jlc3dp.com/3d-printing-quote|
+|Estimated total shipping	|1			|$13.05	|
